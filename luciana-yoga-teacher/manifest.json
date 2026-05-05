@@ -1,0 +1,23 @@
+{
+  "name": "Luciana Gomes Yoga e Ayurveda",
+  "short_name": "Luciana",
+  "description": "Aulas de Yoga online e presencial, Terapia Ayurveda e Florais de Bach.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#4b0082",
+  "icons": [
+    {
+      "src": "/image/luciana3.jpg",
+      "sizes": "192x192",
+      "type": "image/jpg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/image/luciana3.jpg",
+      "sizes": "512x512",
+      "type": "image/jpg",
+      "purpose": "any maskable"
+    }
+  ]
+}
